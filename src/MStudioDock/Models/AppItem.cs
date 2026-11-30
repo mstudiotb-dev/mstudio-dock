@@ -1,3 +1,4 @@
+using System.IO;
 namespace MStudioDock.Models;
 
 public sealed class AppItem

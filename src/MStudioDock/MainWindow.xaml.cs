@@ -226,7 +226,7 @@ public partial class MainWindow : Window
         var b = new Button
         {
             Content = text, Foreground = Brushes.White, Background = Brushes.Transparent,
-            BorderThickness = new Thickness(0), Padding = new Thickness(5, 2), Cursor = Cursors.Hand
+            BorderThickness = new Thickness(0), Padding = new Thickness(5, 2, 5, 2), Cursor = Cursors.Hand
         };
         b.Click += (_, _) => onClick();
         return b;
@@ -373,7 +373,7 @@ public partial class MainWindow : Window
         if (dlg.ShowDialog() != true) return;
         var app = new AppItem
         {
-            Name = Path.GetFileNameWithoutExtension(dlg.FileName),
+            Name = System.IO.Path.GetFileNameWithoutExtension(dlg.FileName),
             Path = dlg.FileName,
             IconKey = "app",
             Group = ""
@@ -548,7 +548,7 @@ public partial class MainWindow : Window
         _tray = new System.Windows.Forms.NotifyIcon { Text = "MStudio Dock", Visible = true };
         try
         {
-            string ico = Path.Combine(AppContext.BaseDirectory, "Assets", "hub.ico");
+            string ico = System.IO.Path.Combine(AppContext.BaseDirectory, "Assets", "hub.ico");
             _tray.Icon = File.Exists(ico) ? new System.Drawing.Icon(ico) : System.Drawing.SystemIcons.Application;
         }
         catch { _tray.Icon = System.Drawing.SystemIcons.Application; }
