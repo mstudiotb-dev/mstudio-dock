@@ -1,0 +1,20 @@
+<Application x:Class="MStudioDock.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <SolidColorBrush x:Key="GlassFill" Color="#B3161B2E" />
+    <LinearGradientBrush x:Key="GlassBorder" StartPoint="0,0" EndPoint="1,1">
+      <GradientStop Color="#FF22D3EE" Offset="0" />
+      <GradientStop Color="#FF818CF8" Offset="0.35" />
+      <GradientStop Color="#FFE879F9" Offset="0.7" />
+      <GradientStop Color="#FFF59E0B" Offset="1" />
+    </LinearGradientBrush>
+    <Style TargetType="ToolTip">
+      <Setter Property="Background" Value="#E6161B2E" />
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="BorderBrush" Value="#FF22D3EE" />
+      <Setter Property="Padding" Value="8,4" />
+    </Style>
+  </Application.Resources>
+</Application>

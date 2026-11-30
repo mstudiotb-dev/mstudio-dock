@@ -1,0 +1,109 @@
+# THỎA THUẬN SỬ DỤNG
+## MSTUDIOTB – TERMS OF USE
+
+MSTUDIOTB cám ơn bạn đã tin tưởng và sử dụng dịch vụ - sản phẩm - phần mềm.
+
+MSTUDIOTB luôn hướng đến việc cung cấp những sản phẩm chất lượng, công cụ hữu ích và trải nghiệm tốt nhất cho khách hàng. Thỏa thuận này được xây dựng nhằm đảm bảo quyền lợi, trách nhiệm và sự minh bạch giữa MSTUDIOTB và người sử dụng.
+
+### 1. CHẤP NHẬN ĐIỀU KHOẢN
+
+Khi cài đặt, truy cập hoặc sử dụng sản phẩm, phần mềm và dịch vụ của MSTUDIOTB, bạn được xem là đã đọc và hiểu các điều khoản áp dụng.
+
+Nếu không đồng ý với những điều khoản này, bạn có quyền từ chối cài đặt hoặc ngừng sử dụng sản phẩm, dịch vụ tương ứng.
+
+### 2. QUYỀN SỞ HỮU VÀ THƯƠNG HIỆU
+
+- MSTUDIOTB là thương hiệu phát triển và cung cấp các sản phẩm, phần mềm, công cụ và dịch vụ công nghệ.
+- Logo, tên thương hiệu, giao diện nhận diện, tài liệu và những nội dung do MSTUDIOTB tự phát triển thuộc quyền sở hữu tương ứng của MSTUDIOTB hoặc chủ sở hữu hợp pháp.
+- Người sử dụng không được tự ý giả mạo thương hiệu, mạo danh đơn vị phát hành hoặc sử dụng nhận diện MSTUDIOTB để gây nhầm lẫn.
+- Không được tự ý xóa bỏ thông tin bản quyền hoặc thông tin ghi nhận tác giả trên những thành phần mà pháp luật hoặc giấy phép tương ứng yêu cầu phải giữ lại.
+
+### 3. QUYỀN SỬ DỤNG SẢN PHẨM VÀ PHẦN MỀM
+
+Người sử dụng được quyền sử dụng sản phẩm theo mục đích và phạm vi được MSTUDIOTB công bố.
+
+Bạn có trách nhiệm:
+- Sử dụng phần mềm đúng mục đích và tuân thủ pháp luật.
+- Không sử dụng sản phẩm để thực hiện hành vi vi phạm pháp luật.
+- Không phát tán mã độc, can thiệp trái phép hoặc gây ảnh hưởng đến hệ thống của người khác.
+- Không giả mạo phiên bản, nguồn phát hành hoặc thông tin chính thức của MSTUDIOTB.
+
+Các quyền sao chép, sửa đổi và phân phối đối với thành phần phần mềm mã nguồn mở vẫn được điều chỉnh theo giấy phép tương ứng.
+
+### 4. GIẤY PHÉP VÀ THÀNH PHẦN BÊN THỨ BA
+
+Một số sản phẩm của MSTUDIOTB có thể sử dụng thư viện, công cụ hoặc thành phần được phát triển bởi bên thứ ba.
+
+Các thành phần này có thể thuộc những giấy phép riêng như GPL, LGPL, MIT, Apache hoặc các giấy phép mã nguồn mở khác.
+
+- Quyền và nghĩa vụ đối với từng thành phần được thực hiện theo giấy phép gốc.
+- Thỏa thuận MSTUDIOTB không thay thế hoặc hạn chế những quyền mà giấy phép mã nguồn mở cấp cho người sử dụng.
+- MSTUDIOTB tôn trọng quyền tác giả và nghĩa vụ ghi nhận nguồn gốc của các thành phần bên thứ ba.
+
+### 5. CẬP NHẬT VÀ HỖ TRỢ
+
+MSTUDIOTB có thể cung cấp các bản cập nhật, sửa lỗi, nâng cấp tính năng và cải thiện hiệu suất sản phẩm.
+
+Tùy từng sản phẩm và chính sách phát hành:
+- Một số bản cập nhật được cung cấp miễn phí.
+- Một số tính năng hoặc dịch vụ bổ sung có thể có điều kiện sử dụng riêng.
+- Thời gian hỗ trợ và phạm vi hỗ trợ được xác định theo chính sách của từng sản phẩm.
+
+MSTUDIOTB sẽ cố gắng duy trì chất lượng và tính ổn định của sản phẩm trong phạm vi khả năng kỹ thuật.
+
+### 6. QUYỀN RIÊNG TƯ VÀ DỮ LIỆU NGƯỜI DÙNG
+
+MSTUDIOTB tôn trọng quyền riêng tư và dữ liệu của người sử dụng.
+
+- Thông tin cá nhân chỉ được thu thập và xử lý khi cần thiết cho hoạt động cung cấp dịch vụ hoặc theo sự đồng ý và căn cứ pháp luật phù hợp.
+- Không chủ động yêu cầu người dùng cung cấp thông tin nhạy cảm nếu không cần thiết.
+- Không sử dụng dữ liệu cá nhân trái với mục đích đã thông báo.
+- Người dùng có trách nhiệm bảo vệ tài khoản, thông tin đăng nhập và dữ liệu cá nhân của mình.
+
+Đối với từng sản phẩm có kết nối trực tuyến, chính sách xử lý dữ liệu cụ thể có thể được công bố riêng.
+
+### 7. GIỚI HẠN TRÁCH NHIỆM
+
+MSTUDIOTB luôn nỗ lực đảm bảo sản phẩm hoạt động ổn định và an toàn.
+
+Tuy nhiên, MSTUDIOTB không cam kết sản phẩm sẽ hoạt động hoàn toàn không có lỗi trong mọi môi trường thiết bị và cấu hình.
+
+Trong phạm vi pháp luật cho phép, MSTUDIOTB không chịu trách nhiệm đối với:
+- Thiệt hại phát sinh do sử dụng sai hướng dẫn.
+- Mất dữ liệu do người dùng không sao lưu.
+- Lỗi phát sinh từ hệ điều hành, phần cứng hoặc phần mềm bên thứ ba.
+- Hành vi can thiệp, sửa đổi hoặc sử dụng sản phẩm trái với hướng dẫn và điều kiện áp dụng.
+
+Điều khoản này không loại trừ những trách nhiệm mà pháp luật không cho phép loại trừ.
+
+### 8. ĐIỀU CHỈNH VÀ CẬP NHẬT THỎA THUẬN
+
+MSTUDIOTB có quyền cập nhật nội dung thỏa thuận khi cần thiết để phù hợp với sự phát triển của sản phẩm, dịch vụ và quy định pháp luật.
+
+Những thay đổi quan trọng sẽ được thông báo thông qua kênh thông tin phù hợp.
+
+Phiên bản thỏa thuận mới không được sử dụng để tước bỏ các quyền đã được cấp theo giấy phép mã nguồn mở.
+
+### 9. LIÊN HỆ VÀ HỖ TRỢ
+
+Mọi thắc mắc, góp ý, phản hồi hoặc yêu cầu hỗ trợ, vui lòng liên hệ:
+
+- **Thương hiệu:** MSTUDIOTB
+- **Email:** mstudiotb@gmail.com
+- **Zalo hỗ trợ:** 0933101995
+
+MSTUDIOTB luôn ghi nhận ý kiến đóng góp để cải thiện chất lượng sản phẩm và dịch vụ.
+
+---
+
+### LỜI CẢM ƠN
+
+Cảm ơn bạn đã lựa chọn và đồng hành cùng MSTUDIOTB.
+
+Mỗi sự tin tưởng và đóng góp của bạn là động lực để chúng tôi tiếp tục nghiên cứu, phát triển và hoàn thiện những sản phẩm công nghệ có giá trị.
+
+**MSTUDIOTB – Sáng tạo công nghệ, kiến tạo trải nghiệm.**
+
+© MSTUDIOTB. All rights reserved, subject to applicable third-party licenses.
+
+**Phiên bản thỏa thuận: 1.0**
